@@ -47,7 +47,7 @@ Available options: Lots of `backtrader`'s built-in options are supported. A (pro
 Additional Parameters:
 `btplotting` also features some extra plotting parameters:
 * `plotid` - assigns an identifier to a plot object. Used to reference it in the late plot configuration.
-* `plottab` - name of a tab this object should be plotted to. Allows to define custom tabs. If not provided then objects will be plotted by category (`Datas` or `Indicators`). Only allowed for data and indicator object. Does only apply for plot master objects.
+* `plottab` - name of a tab this object should be plotted to. Allows to define custom tabs. If not provided then objects will be plotted by category (`Datas`, `Indicators` or `Observers`).
 * `plotaspectratio` - assigns a custom aspect ratio
 * `plotorder` - an integer defining the order of the objects inside a tab. All objects default to `0`. Can only be used on data masters. Objects are ordered with smaller numbers first.
 
