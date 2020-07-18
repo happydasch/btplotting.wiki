@@ -6,7 +6,8 @@ The class `BacktraderPlotting` accepts the following special options:
 * `filename` - output filename
 * `plotconfig` - a Python dictionary with individual plot options as described below
 * `output_mode` - one of 'show', 'save' or 'memory'. `memory` will not save to file but return the model. `save` will save the model to disk. `show` will save the model to disk and automatically launch in browser.
-
+* `tabs` - A list with tabs to add
+* `use_default_tabs` - If False, then no tabs will be added by default, if set to True, default tabs will be added
 
 All other options will be interpreted as scheme parameters and will be directly forwarded to modify the currently used scheme.
 
@@ -68,7 +69,7 @@ Normally in `backtader` the plotting configuration is done inside the strategy c
             subplot=True,
         ),
     }
-    b = BacktraderPlotting(style='bar', plot_mode='single', scheme=Tradimo(), plotconfig=plotconfig)
+    b = BacktraderPlotting(style='bar', scheme=Tradimo(), plotconfig=plotconfig)
     cerebro.plot(b)
 ```
 
